@@ -21,11 +21,6 @@ Bonvoy, Hilton, Hyatt, IHG, Accor, Four Seasons and Rosewood, which comes to
 - Live: [pinpoints.ethanasm.me](https://pinpoints.ethanasm.me)
 - Source: [github.com/ethanasm/pinpoints](https://github.com/ethanasm/pinpoints)
 
-The name is pins on a map plus loyalty points. It beat Suitemap, which reads
-like a typo for the least exciting file on a website, and Chainspotting, which
-is the better joke but falls apart if I ever add airlines. Nobody calls an
-airline a chain. They call it other things.
-
 ## How it came about
 
 Every chain has a perfectly good map of its own hotels, and no interest in
