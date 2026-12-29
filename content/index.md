@@ -34,3 +34,6 @@ that were interesting to solve.
   data and matched on shape, honest silence when a backend can't answer, and
   reaching production databases you can't connect to. Extracted from Showbook's
   morning health check.
+- [[building-tiny-transit|Tiny Transit]]. San Francisco as an illustrated
+  miniature with the real trains and buses moving on it, and the small lies it
+  takes to turn a report every ninety seconds into something that glides.
