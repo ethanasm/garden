@@ -1,7 +1,7 @@
 ---
 title: Pinpoints
 date: 2026-12-29
-description: A free map of 35,009 chain hotels and who flies where, and the surprisingly philosophical question of where Las Vegas is.
+description: A free map of 35,009 chain hotels, who flies where and where the trains go, and the surprisingly philosophical question of where Las Vegas is.
 tags:
   - projects
   - typescript
@@ -167,11 +167,38 @@ I checked a week in October against what US airlines reported to the government.
 The site had 98% of their routes. About 1% of what it showed was wrong, mostly planes
 being moved around with nobody aboard to ask.
 
+## Then, inevitably, trains
+
+There's a [Trains side](https://pinpoints.ethanasm.me/?train) now too. Pick a city to
+see everywhere a direct train goes, sorted by how long you'd be sitting down. Pick a
+route and you get every train of the day, with its stops. If nothing runs direct, it
+looks for a trip with one change. And it shows the plane beside the train, so they can
+settle it between themselves.
+
+Railways publish their timetables, free, which after the airlines felt like a trap.
+It covers long-distance trains in 22 countries: 51 companies, about 4,100 towns and
+74,000 trains a week. The files had some views of their own:
+
+* **One train, two names.** Several times a day, Paris to Strasbourg is listed as a
+  German ICE and a French TGV, leaving in the same minute and arriving in the same
+  minute. I counted them twice, then once.
+* **Vancouver is not Vancouver.** Amtrak's file put Vancouver, Washington on the clock
+  of Vancouver, Canada. Trains went back in time there, then got a
+  whole extra day to make up for it.
+* **Treviso had moved.** One Italian file puts its station 5 km east of the
+  town. I moved it back.
+
+South Korea's timetable is a copy from November 1 that nobody has updated, so every
+result from it says so.
+
 ## Honest notes
 
 **The flights aren't a timetable.** They're flights that were seen. Where few
 volunteers are listening, such as much of China and Africa, some are missing, and
 those airports say so.
+
+**The trains are a timetable,** which has never stopped a train from being late. A country
+that isn't covered says there's no timetable for it, not that it has no trains.
 
 **Some of these hotels may not be there.** The price of never deleting a hotel
 on a hunch is keeping a few that have closed or changed flags, mostly those
@@ -182,7 +209,7 @@ before you drive to one.
 behind Chrome, Safari and Firefox, and it has been through an iPhone simulator.
 Real thumbs are, for now, a matter of faith.
 
-**It isn't affiliated with any hotel company or airline,** which should be clear from the
+**It isn't affiliated with any hotel company, airline or railway,** which should be clear from the
 tone.
 
 **One hotel isn't there, because it isn't anywhere yet.** The Regent Kuala Lumpur
