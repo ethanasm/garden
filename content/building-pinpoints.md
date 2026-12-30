@@ -176,8 +176,8 @@ looks for a trip with one change. And it shows the plane beside the train, so th
 settle it between themselves.
 
 Railways publish their timetables, free, which after the airlines felt like a trap.
-It covers long-distance trains in 22 countries: 51 companies, about 4,100 towns and
-74,000 trains a week. The files had some views of their own:
+It covers long-distance trains in 23 countries: 72 companies, about 4,900 towns and
+93,000 trains a week. The files had some views of their own:
 
 * **One train, two names.** Several times a day, Paris to Strasbourg is listed as a
   German ICE and a French TGV, leaving in the same minute and arriving in the same
