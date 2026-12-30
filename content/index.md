@@ -37,6 +37,6 @@ that were interesting to solve.
 - [[building-tiny-transit|Tiny Transit]]. San Francisco as an illustrated
   miniature with the real trains and buses moving on it, and the small lies it
   takes to turn a report every ninety seconds into something that glides.
-- [[building-pinpoints|Pinpoints]]. A free map of where your hotel chains are, built
+- [[building-pinpoints|Pinpoints]]. A map of where your hotel chains are, built
   from open data with nothing that can bill me, and the surprisingly hard question
   of where Las Vegas is.

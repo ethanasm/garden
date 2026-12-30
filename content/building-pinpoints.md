@@ -1,7 +1,7 @@
 ---
 title: Pinpoints
 date: 2026-12-29
-description: A free map of 35,009 chain hotels, who flies where and where the trains go, and the surprisingly philosophical question of where Las Vegas is.
+description: A map of 35,009 chain hotels, who flies where and where the trains go, and the surprisingly philosophical question of where Las Vegas is.
 tags:
   - projects
   - typescript
@@ -11,14 +11,15 @@ tags:
 
 # Pinpoints
 
-A free map that answers one question: I have loyalty to a hotel chain, for
+A map that answers one question: I have loyalty to a hotel chain, for
 reasons that made sense at the time, so where can I go and be loyal? Pick a
 place, filter by chain or brand, and see what's there. It covers Marriott
 Bonvoy, Hilton, Hyatt, IHG, Accor, Four Seasons and Rosewood, which comes to
 35,009 hotels under 176 brand names. Nobody needs 176 brand names. More than
 3,300 of the hotels are Hamptons.
 
-- Live: [pinpoints.ethanasm.me](https://pinpoints.ethanasm.me)
+- Site: [pinpoints.ethanasm.me](https://pinpoints.ethanasm.me). It isn't open to the public
+  yet, so for now you'll only see the front page.
 - Source: [github.com/ethanasm/pinpoints](https://github.com/ethanasm/pinpoints)
 
 ## How it came about
@@ -29,19 +30,18 @@ like your dates, your party size, and a moment of your time regarding a sale
 that ends in eleven minutes.
 
 I wanted the step before all that. Take a region, Tuscany say, with no dates
-yet: which of these programs has anything there at all? That's a list and a map. It shouldn't
-need an account.
+yet: which of these programs has anything there at all? That's a list and a map.
 
-So it has no accounts, no ads and no prices. Prices are what
+So it has no ads and no room prices. Prices are what
 [[building-vacation-price-tracker|Vacation Price Tracker]] is for, and that app
-has a database, a workflow engine and feelings about cabin class. This one is a
-folder of files.
+has a database, a workflow engine and feelings about cabin class. This one is
+mostly a folder of files.
 
 **Stack**, for skimmers: TypeScript, Preact and Vite, with MapLibre drawing
-OpenFreeMap tiles. A static site on GitHub Pages, rebuilt from open data by a
-weekly GitHub Action. There's no backend. There's one API key, for the Google
-panel with a hotel's rating and photos, and it stops at 300 requests a day, which
-is well inside the free amount. So nothing in it can send me a bill. After writing
+OpenFreeMap tiles. The data is a set of files, rebuilt from open sources by weekly
+GitHub Actions. A small Cloudflare Worker and database handle signing in. The Google
+panel with a hotel's rating and photos stops at 300 requests a day, which
+is well inside the free amount. After writing
 [[building-mcp-budget-governor|an entire library]] about surprise invoices, I
 decided to try not having any.
 
