@@ -1,7 +1,7 @@
 ---
 title: Pinpoints
 date: 2026-12-29
-description: A free map of 35,009 chain hotels, and the surprisingly philosophical question of where Las Vegas is.
+description: A free map of 35,009 chain hotels and who flies where, and the surprisingly philosophical question of where Las Vegas is.
 tags:
   - projects
   - typescript
@@ -39,8 +39,9 @@ folder of files.
 
 **Stack**, for skimmers: TypeScript, Preact and Vite, with MapLibre drawing
 OpenFreeMap tiles. A static site on GitHub Pages, rebuilt from open data by a
-weekly GitHub Action. There's no backend and no API key, so there's nothing in
-it that can send me a bill. After writing
+weekly GitHub Action. There's no backend. There's one API key, for the Google
+panel with a hotel's rating and photos, and it stops at 300 requests a day, which
+is well inside the free amount. So nothing in it can send me a bill. After writing
 [[building-mcp-budget-governor|an entire library]] about surprise invoices, I
 decided to try not having any.
 
@@ -135,19 +136,54 @@ own colors. They were chosen as a set, so that any two can be told apart, with
 the common kinds of color blindness too. No logos either. Those belong to people
 with legal departments.
 
+## Then I added planes
+
+Once you know where you could stay, the next question is how you'd get there. So
+there's now a [Flights side](https://pinpoints.ethanasm.me/?fly). Pick an airport
+to see who flies where, pick an airline to see its whole map, or type a route and
+see who flies it and about how often. Then go back to the hotels at the other
+end, which was the point.
+
+Schedules cost money, and I've covered how I feel about that. Planes, on the
+other hand, announce themselves to anyone with an antenna.
+[adsb.lol](https://www.adsb.lol/) collects those signals from volunteers and
+publishes the lot, about 4 GB for each day. Every Tuesday a job reads the
+week and works out who took off from where and landed where. It comes to about
+17,000 routes, 426 airlines and 2,250 airports. Nobody is quoted a price.
+
+Planes turn out to be unreliable narrators:
+
+* **SkyWest is four airlines in a trench coat.** Its planes fly as United Express,
+  Delta Connection, American Eagle and Alaska. You can't buy a ticket on SkyWest,
+  so each flight counts as the airline that sold it.
+* **Not every flight is a route.** One day in December, planes bound for Redmond,
+  Oregon landed in Portland instead and hopped over later. For a short while
+  the site believed United flew Portland to Redmond. Now an airline has to be
+  tracked going both ways, several times, before it gets a line on the map.
+* **Some do only go one way.** Aeroméxico flies Seoul to Mexico City nonstop, but not
+  back. That one gets to stay.
+
+I checked a week in October against what US airlines reported to the government.
+The site had 98% of their routes. About 1% of what it showed was wrong, mostly planes
+being moved around with nobody aboard to ask.
+
 ## Honest notes
+
+**The flights aren't a timetable.** They're flights that were seen. Where few
+volunteers are listening, such as much of China and Africa, some are missing, and
+those airports say so.
 
 **Some of these hotels may not be there.** The price of never deleting a hotel
 on a hunch is keeping a few that have closed or changed flags, mostly those
 January Hiltons. Anything not confirmed in the last 60 days says so. Check
 before you drive to one.
 
-**It has only been tested in Chromium.** Safari, Firefox and actual phones are,
-for now, a matter of faith.
+**It hasn't been tested on an actual phone.** Every change runs in the engines
+behind Chrome, Safari and Firefox, and it has been through an iPhone simulator.
+Real thumbs are, for now, a matter of faith.
 
-**It isn't affiliated with any hotel company,** which should be clear from the
+**It isn't affiliated with any hotel company or airline,** which should be clear from the
 tone.
 
-**At least one hotel is missing, and I know exactly which.** The Regent Kuala Lumpur has
-no position in any source I use. It exists. It's in Kuala Lumpur. That's all
-anyone will tell me.
+**One hotel isn't there, because it isn't anywhere yet.** The Regent Kuala Lumpur
+has a page, a name and a city. It opens in 2027, and it can have a pin then.
