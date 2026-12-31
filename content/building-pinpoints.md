@@ -1,7 +1,7 @@
 ---
 title: Pinpoints
 date: 2026-12-29
-description: A map of 35,009 chain hotels, who flies where and where the trains go, and the surprisingly philosophical question of where Las Vegas is.
+description: A map of 43,607 chain hotels, who flies where and where the trains go, and the surprisingly philosophical question of where Las Vegas is.
 tags:
   - projects
   - typescript
@@ -13,10 +13,9 @@ tags:
 
 A map that answers one question: I have loyalty to a hotel chain, for
 reasons that made sense at the time, so where can I go and be loyal? Pick a
-place, filter by chain or brand, and see what's there. It covers Marriott
-Bonvoy, Hilton, Hyatt, IHG, Accor, Four Seasons and Rosewood, which comes to
-35,009 hotels under 176 brand names. Nobody needs 176 brand names. More than
-3,300 of the hotels are Hamptons.
+place, filter by chain or brand, and see what's there. It covers nine
+hotel groups, which comes to 43,607 hotels under 207 brand names. Nobody needs
+207 brand names. More than 3,300 of the hotels are Hamptons.
 
 - Site: [pinpoints.ethanasm.me](https://pinpoints.ethanasm.me). It isn't open to the public
   yet, so for now you'll only see the front page.
@@ -45,7 +44,7 @@ is well inside the free amount. After writing
 [[building-mcp-budget-governor|an entire library]] about surprise invoices, I
 decided to try not having any.
 
-## Thirty-five thousand hotels, some of them real
+## Forty-three thousand hotels, some of them real
 
 The hotels mostly come from [All The Places](https://www.alltheplaces.xyz/), an
 open project that collects the chains' own hotel finders every week. It's a
@@ -69,7 +68,8 @@ And one group that gets in, but only after a wash: hotels in the lovely city of
 `${hotelInfo.address.city}`, whose pages were saved before the template was
 filled in.
 
-Four Seasons and Rosewood are small enough to be checked by hand, so they are.
+Four Seasons, Rosewood and Auberge Collection are small enough to be checked by
+hand, so they are.
 Four Seasons lists 144 properties. Three weren't open and one is a boat, which
 is how I ended up with 140 and an opinion about boats.
 
@@ -111,7 +111,7 @@ now has a rule for each way the agreement breaks:
 * **Some of the best places aren't on the official map.** Napa Valley, the French
   Riviera and Lake Tahoe are things people say, not boundaries in the data, so
   there are 136 of those as hand-drawn shapes. Cinque Terre was one of them. It has no
-  hotels from any of the seven chains, so it doesn't appear, and good for it.
+  hotels from any of the nine chains, so it doesn't appear, and good for it.
 
 That makes 19,162 searchable places, including five called Paris and twelve
 called Springfield, three of which are in Ohio. Ohio also has a London and a
@@ -131,7 +131,7 @@ on screen lives in the address bar, so a view can be sent to somebody. And every
 place keeps its id forever, even if its last hotel closes, because a shared link
 should break before it quietly takes you to a different Springfield.
 
-Seven chains also means seven pin colors. They're deliberately not the chains'
+Nine chains also means nine pin colors. They're deliberately not the chains'
 own colors. They were chosen as a set, so that any two can be told apart, with
 the common kinds of color blindness too. No logos either. Those belong to people
 with legal departments.
